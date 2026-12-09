@@ -76,4 +76,6 @@
 		- [[002.01 The Capital]]
 		- [[002.02 Skyfort Arena]]
 		- [[002.03 Golden Island]]
-		- 002.04
+		- [[002.04 Keelhaven]]
+		- 002.05 Keelhaven Inn
+		- 002.06
