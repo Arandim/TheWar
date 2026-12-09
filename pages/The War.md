@@ -74,7 +74,8 @@
 			- 001.06.02 Characters and Dialogue
 	- [[002 Northern Rivellon]]
 		- [[002.01 The Capital]]
-			-
+			- [[002.01.01 Areas in The Capital]]
+			- [[002.01.02 Characters in the Capital]]
 		- [[002.02 Skyfort Arena]]
 		- [[002.03 Golden Island]]
 		- [[002.04 Keelhaven]]
