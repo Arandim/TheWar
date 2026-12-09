@@ -77,5 +77,5 @@
 		- [[002.02 Skyfort Arena]]
 		- [[002.03 Golden Island]]
 		- [[002.04 Keelhaven]]
-		- 002.05 Keelhaven Inn
-		- 002.06
+		- [[002.05 Keelhaven Inn]]
+		- [[002.06 Keelhaven Forest]]
