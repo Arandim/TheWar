@@ -76,3 +76,4 @@
 		- [[002.01 The Capital]]
 		- [[002.02 Skyfort Arena]]
 		- [[002.03 Golden Island]]
+		- 002.04
